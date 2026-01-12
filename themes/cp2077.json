@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "appearance": "dark",
+  "icon": "/home/jowidev2/nigga.jpeg",
+  "name": "Cyberpunk2077",
+  "description": "Cyberpunk 2077 interface colors (flat, no gradient)",
+  "palette": {
+    "background": "#d4af35",
+    "foreground": "#397984",
+    "blue": "#00FFF7",
+    "green": "#6FFFB0",
+    "magenta": "#FF73FA",
+    "orange": "#FF9E00",
+    "purple": "#BC00FF",
+    "red": "#FF003C",
+    "yellow": "#FCEE0A",
+
