@@ -24,6 +24,10 @@
    "launcher_window": {
       "opacity": 0.8
    },
+   "favorites": [
+      "applications:zen",
+      "clipboard:history"
+   ],
    "providers": {
       "applications": {
          "preferences": {
